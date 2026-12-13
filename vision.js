@@ -330,11 +330,12 @@ function theatre(canvas,images){
  const choir=(preview?murmuration():swarm)(t,data)
  gl.bindBuffer(gl.ARRAY_BUFFER,workers);gl.bufferData(gl.ARRAY_BUFFER,choir.stream,gl.DYNAMIC_DRAW)
  let w=canvas.width,h=canvas.height,xw=dual?w/2:w
+ const field=dual?.965:Math.min(1.09,.715*Math.max(1,Math.sqrt(h/xw)))
  // One conservative frustum covers both eyes, including the neck pivot.
  let used=0
  for(let j=0;j<choir.stream.length;j+=24){
   const [x,y,z]=choir.stream.subarray(j,j+3)
-  const depth=-(x*basis[6]+y*basis[7]+z*basis[8]),lim=(dual?.965:.715)*depth
+  const depth=-(x*basis[6]+y*basis[7]+z*basis[8]),lim=(field)*depth
   if(depth<-.7||Math.abs(x*basis[0]+y*basis[1]+z*basis[2])>lim*xw/h+1||
      Math.abs(x*basis[3]+y*basis[4]+z*basis[5])>lim+1)continue
   visible.set(choir.stream.subarray(j,j+24),used);used+=24
@@ -345,7 +346,7 @@ function theatre(canvas,images){
  gl.viewport(i*xw,0,xw,h)
  function use({p,u}){
  gl.useProgram(p);gl.uniform1f(u.t,t);gl.uniform1f(u.weather,weather);gl.uniform1f(u.eye,dual?(i-.5)*.062:0)
- gl.uniform1f(u.aspect,xw/h);gl.uniform1f(u.zoom,dual?.965:.715);gl.uniformMatrix3fv(u.basis,false,basis)
+ gl.uniform1f(u.aspect,xw/h);gl.uniform1f(u.zoom,field);gl.uniformMatrix3fv(u.basis,false,basis)
  }
  use(sky);gl.drawArrays(gl.TRIANGLES,0,3)
  gl.enable(gl.DEPTH_TEST)

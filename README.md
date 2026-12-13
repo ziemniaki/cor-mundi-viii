@@ -1,6 +1,6 @@
 # The Last Judgement · Dies Irae VIII · Cor Mundi · The Surveyors
 
-[Enter the work](https://ziemniaki.github.io/cor-mundi-viii/?v=12)
+[Enter the work](https://ziemniaki.github.io/cor-mundi-viii/?v=13)
 
 A perpetual oratorio for a single witness. A vein of light passes under the teeth of a brass wheel. Follow it around your head and it passes over them. A second, smaller pulse follows the first. The instrument is alive.
 
@@ -15,10 +15,13 @@ For a source at distance d the amplitude multiplier is 1 / sqrt(1 + (d / r)²). 
 
 A close inspection sounds a pair of short calls. Each crew has a head-relative motor voice controlled by its nearest member. The fast cuts give way to a swelling chord before a rupture. At entry the instrument generates a stereo recording of a modelled plate with sixteen modes, excited by a field of small fractures. An eight-line feedback network creates a long, frequency-dependent decay. Each rupture layers two tunings of this sound with scattered cuts and a twelve-voice response on the current harmony. The next crew can arrive while the previous chord is still sounding.
 
-## Cardboard
-Open in Safari over HTTPS. Hide the toolbar or launch from the Home Screen for more display space. Unlock rotation. Use headphones at a comfortable volume. Sit facing forward, turn the phone sideways, tap Enter Cardboard and grant motion access. Place the phone in the viewer during the eight-second lead-in. Face forward until the sound begins. There are no further controls. Switch away to pause or close the tab to end.
+## Single view
+Choose Full screen on a phone in portrait or landscape. Swipe to turn, or enable motion before entering. Rotate at any time. If the browser keeps its toolbars visible, hide them or launch from the Home Screen for more space. On a computer choose Full screen or Windowed, drag to turn and press F to switch between them.
 
-The optical profile approximates a compact phone and a generic Cardboard viewer. Individual lenses, screen alignment and sensor drift vary. Orientation tracking drives a virtual neck pivot. There is no tracking of physical translation. On desktop, drag to turn. A phone without motion data can enter this same flat preview.
+## Cardboard
+Open in Safari over HTTPS. Hide the toolbar or launch from the Home Screen for more display space. Unlock rotation. Use headphones at a comfortable volume. Sit facing forward, turn the phone sideways, tap Cardboard and grant motion access. Place the phone in the viewer during the eight-second lead-in. Face forward until the sound begins. There are no further controls. Switch away to pause or close the tab to end.
+
+The optical profile approximates a compact phone and a generic Cardboard viewer. Individual lenses, screen alignment and sensor drift vary. Orientation tracking drives a virtual neck pivot. There is no tracking of physical translation. On desktop, drag to turn. If motion is unavailable, choose Full screen and swipe.
 
 ## Construction
 Nine rotating shells carry 21 closed bands. Three generated transparent WebP sheets supply the materials. At startup the renderer unwraps a circular brass seal and two vortices into strips and packs them alongside the writing, pendants and pointed arches. Each strip wraps an integer number of times around a mesh.

@@ -11,7 +11,7 @@ function lantern(canvas,images){
  function draw(t,m,dual,preview=false){
  const {data,weather,close}=world(t)
  const choir=(preview?murmuration():swarm)(t,data)
- let vw=canvas.width/(dual?2:1),vh=canvas.height,z=dual?.96:.715
+ let vw=canvas.width/(dual?2:1),vh=canvas.height,z=dual?.96:Math.min(1.09,.715*Math.max(1,Math.sqrt(vh/vw)))
  if(w!==vw||h!==vh){
  w=sheet.width=vw;h=sheet.height=vh;buf=s.createImageData(w,h);out=new Uint32Array(buf.data.buffer)
  }
